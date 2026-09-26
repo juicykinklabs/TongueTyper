@@ -1,4 +1,4 @@
-GWR-pcb-backups/*
+*-backups/*
 *.lck
 .history
 *.step
