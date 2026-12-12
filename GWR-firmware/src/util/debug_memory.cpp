@@ -3,6 +3,7 @@
 #include <Arduino.h>
 
 #include "config/app_conf.h"
+#include "config/hardware_conf.h"
 
 void task_debug_mem(void *pv) {
     while (1) {
@@ -29,7 +30,17 @@ void task_debug_mem(void *pv) {
                 vPortFree(taskStats);
             }
         }
-        vTaskDelay(2000);
+        
+        if (Serial.available() && Serial.read() == 'p') {
+            debuglnF("PIN STATES:");
+            for (int p = 0; p < GPIO_NUM_MAX; p++) {
+                if (digitalPinIsValid(p)) {
+                    debugf("Pin %d is %s\n", p, digitalRead(p) ? "HIGH" : "LOW");
+                }
+            }
+        }
+        
+        vTaskDelay(1000);
     }
     vTaskDelete(NULL);
 }

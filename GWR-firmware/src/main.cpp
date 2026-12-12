@@ -111,47 +111,45 @@ void setup() {
     DEVICE_MODE = KEYBOARD;
 
     // *** TEST CODE BELOW ***
-    //debugln("starting accel");
-    //xTaskCreate(task_accel, "Accel", 4096, NULL, 3, NULL);
+    debugln("starting accel");
+    xTaskCreate(task_accel, "Accel", 4096, NULL, 3, NULL);
     
-    //debugln("starting mouse");
-    //xTaskCreate(task_mouse, "Mouse", 4096, NULL, 5, NULL);
+    debugln("starting mouse");
+    xTaskCreate(task_mouse, "Mouse", 4096, NULL, 5, NULL);
     
-    debugln("starting haptics");
-    xTaskCreate(task_hapticEngine, "Haptics", 4096, NULL, 7, NULL);    
+    //debugln("starting haptics");
+    //xTaskCreate(task_hapticEngine, "Haptics", 4096, NULL, 7, NULL);    
     
-    debugln("starting battery readings");
-    xTaskCreate(task_batt, "Battery", 4096, NULL, 7, NULL);    
+    //debugln("starting battery readings");
+    //xTaskCreate(task_batt, "Battery", 4096, NULL, 7, NULL);    
     
-    debugln("starting display");
-    xTaskCreate(task_displayImageOrText, "Display", 4096, NULL, 4, NULL);
+    //debugln("starting display");
+    //xTaskCreate(task_displayImageOrText, "Display", 4096, NULL, 4, NULL);
     
-    // xTaskCreate(task_soundfx, "Audio", 8192, NULL, 8, NULL); //requires wireless, but will ignore if wireless not ready
-    // vTaskDelay(1000);
-    //xTaskCreate(task_wificonnection, "Wireless", 4096, NULL, 9, NULL); // task started, but wifi may not be ready. put tasks that require wifi after the gate.
-    //while (settings.wifi.enabled && !g_wifiReady) {
-    //    vTaskDelay(100); // wait before advancing further into setup
-    //}
+    pinMode(Pins::TFT::CS, INPUT);
+    pinMode(Pins::TFT::BL, INPUT);
+
+   //xTaskCreate(task_soundfx, "Audio", 8192, NULL, 8, NULL); //requires wireless, but will ignore if wireless not ready
+
+   //xTaskCreate(task_wificonnection, "Wireless", 4096, NULL, 9, NULL); // task started, but wifi may not be ready. put tasks that require wifi after the gate.
+   //while (settings.wifi.enabled && !g_wifiReady) {
+   //    vTaskDelay(100); // wait before advancing further into setup
+   //}
+
+    
     //debugln("starting server");
     //xTaskCreate(task_webserver, "WebAPI", 8192, NULL, 10, NULL);
         
         
-    debugln("starting buttons");
-    xTaskCreate(task_buttons, "Buttons", 8192, NULL, 8, NULL);
+    //debugln("starting buttons");
+    //xTaskCreate(task_buttons, "Buttons", 8192, NULL, 8, NULL);
     
-    debugln("starting core router");
-    xTaskCreate(task_moderouter, "Mode Task", 8192, NULL, 5, NULL);
+    //debugln("starting core router");
+    //xTaskCreate(task_moderouter, "Mode Task", 8192, NULL, 5, NULL);
     
+
     debuglnF("setup() complete.");
 
-    while(1) {
-        queueHapticPattern(pattern_Blip);
-        vTaskDelay(1000);
-        queueHapticPattern(pattern_Jolt);
-        vTaskDelay(1000);
-        queueHapticPattern(pattern_Triangle);
-        vTaskDelay(1000);
-    }
 }
 
 void loop() { vTaskDelete(NULL); }

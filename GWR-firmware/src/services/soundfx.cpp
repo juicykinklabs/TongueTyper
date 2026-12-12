@@ -31,7 +31,6 @@ void task_soundfx(void *pv) {
         // todo: handle failure
         vTaskDelete(NULL);
     }
-
     AudioMessage thisAudioEvent;
 
     while (1) {
@@ -70,9 +69,9 @@ void task_soundfx(void *pv) {
                 }
             }
             if (!connectionSuccess) {
-                debugln("audio goof >_<");
+                debugln("audio connector error");
             } else {
-                debugln("ok done :3");
+                debugln("audio success");
             }
         }
     }
