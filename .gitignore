@@ -1,6 +1,8 @@
 tt-models/scratch/*
-tt-Media/MockFS/usermedia/images/*
-tt-Media/MockFS/usermedia/sounds/*
+tt-media/MockFS/usermedia/images/*
+tt-media/MockFS/usermedia/sounds/*
 ~$*.xlsx
 GWR.code-workspace
 /business
+
+notes.txt
