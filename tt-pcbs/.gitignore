@@ -1,8 +1,6 @@
 *-backups/
 *.lck
+*.bak
 .history
-*.step
 fp-lib-table
-
 *.kicad_prl
-fabrication_outputs/
