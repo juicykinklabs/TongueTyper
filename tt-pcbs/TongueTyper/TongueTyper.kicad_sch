@@ -889,7 +889,7 @@
 	)
 	(text "place by GAIN pin"
 		(exclude_from_sim no)
-		(at 36.068 156.21 0)
+		(at 38.608 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -897,7 +897,7 @@
 		)
 		(uuid "692ef082-a924-4408-8dee-26abcfc8c75b")
 	)
-	(text "\naccel mark\npolarity markings\njlcjlcjlc"
+	(text "\naccel mark\npolarity markings\njlcjlcjlc\n\nversion"
 		(exclude_from_sim no)
 		(at 73.914 88.9 0)
 		(effects
@@ -957,6 +957,26 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 171.45) (xy 66.04 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31cf6714-1b45-40b5-8d0f-087faa1fd281")
+	)
+	(wire
+		(pts
+			(xy 62.23 163.83) (xy 66.04 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41ecddfe-d96e-40c8-8a43-f63eb731e518")
+	)
+	(wire
+		(pts
 			(xy 52.07 64.77) (xy 52.07 69.85)
 		)
 		(stroke
@@ -977,23 +997,13 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 116.84) (xy 33.02 116.84)
+			(xy 66.04 148.59) (xy 66.04 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c063f76-05f2-4e5b-bdb5-08bb2a6ee86f")
-	)
-	(wire
-		(pts
-			(xy 33.02 116.84) (xy 33.02 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79060579-d634-4df6-a06c-e67811f48cb1")
+		(uuid "708be179-a553-4b36-accf-f7c4b20b008a")
 	)
 	(wire
 		(pts
@@ -1007,6 +1017,26 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 148.59) (xy 66.04 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f5292c-56e1-4406-b781-578edcafe5fa")
+	)
+	(wire
+		(pts
+			(xy 66.04 156.21) (xy 66.04 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93f35a74-fe34-4f53-8e48-7fd3bda98626")
+	)
+	(wire
+		(pts
 			(xy 52.07 59.69) (xy 52.07 64.77)
 		)
 		(stroke
@@ -1014,6 +1044,16 @@
 			(type default)
 		)
 		(uuid "b0810611-a4e6-4379-b8f5-19276e0749ed")
+	)
+	(wire
+		(pts
+			(xy 66.04 163.83) (xy 66.04 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8dd73d-9c8a-4c7f-879e-b3b276e28008")
 	)
 	(wire
 		(pts
@@ -1037,7 +1077,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 148.59) (xy 38.1 153.67)
+			(xy 40.64 156.21) (xy 40.64 161.29)
 		)
 		(stroke
 			(width 0)
@@ -1057,7 +1097,17 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 153.67) (xy 38.1 153.67)
+			(xy 62.23 171.45) (xy 66.04 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7562126-b575-4337-9d45-fc6157798c95")
+	)
+	(wire
+		(pts
+			(xy 29.21 161.29) (xy 40.64 161.29)
 		)
 		(stroke
 			(width 0)
@@ -1075,9 +1125,19 @@
 		)
 		(uuid "f8c631a6-05df-4b58-b9ff-33dc6b4ac350")
 	)
-	(global_label "VBAT_DIVIDED"
+	(wire
+		(pts
+			(xy 62.23 156.21) (xy 66.04 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd997726-82cb-41a3-9a3a-c9bb733e0911")
+	)
+	(global_label "sig_LED_DATA"
 		(shape input)
-		(at 29.21 124.46 0)
+		(at 105.41 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1085,9 +1145,9 @@
 			)
 			(justify left)
 		)
-		(uuid "09a917c1-51d5-4c5d-9f4f-5aaa4977aa8e")
+		(uuid "15ade4b3-6650-4843-9e7a-627e6d5f0d7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.8348 124.46 0)
+			(at 120.9742 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1096,54 +1156,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "sigcs_ADXL"
-		(shape input)
-		(at 140.97 146.05 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "212ce88b-9cc1-4e11-a79a-dec2a0bea9c0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127.5224 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "sig_AMPLIFIER_EN"
-		(shape input)
-		(at 140.97 140.97 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2c72cb7f-94b6-46f8-931a-e15411f5b02d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.2329 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -1197,7 +1209,7 @@
 	)
 	(global_label "sig_ESP_RESET"
 		(shape input)
-		(at 29.21 139.7 0)
+		(at 29.21 149.86 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1207,7 +1219,7 @@
 		)
 		(uuid "3e46ef81-071b-4fb0-a38b-d7c7195e4a83")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.2859 139.7 0)
+			(at 46.2859 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1219,19 +1231,19 @@
 			)
 		)
 	)
-	(global_label "sig_EXP_INTA"
+	(global_label "VBAT_DIVIDED_unprot"
 		(shape input)
-		(at 142.24 118.11 180)
+		(at 29.21 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "46aae11e-dcef-42d3-99b8-9cad52a9bfeb")
+		(uuid "4481703a-1035-4456-a358-eb0733a8aea9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.9177 118.11 0)
+			(at 51.9103 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1239,23 +1251,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
-	(global_label "sigcs_TFT"
+	(global_label "sig_TFT_RESET"
 		(shape input)
-		(at 142.24 110.49 180)
+		(at 130.81 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "5fc590ec-762c-4743-92b9-1a2f3218c0e3")
+		(uuid "50b0fb36-db58-4c30-ac09-037a2187d9c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.3648 110.49 0)
+			(at 147.2812 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1263,23 +1275,47 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
+			)
+		)
+	)
+	(global_label "sigcs_ADXL"
+		(shape input)
+		(at 156.21 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "679af6cd-1eaa-4b6f-8bd3-dcc930cfd9b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.6576 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "sigcs_EXP"
 		(shape input)
-		(at 142.24 114.3 180)
+		(at 156.21 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "65e767a1-2ae0-49cf-b136-80e10d6c4286")
+		(uuid "6d2bb94f-e67a-4bd9-99a2-34783904e87f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.7601 114.3 0)
+			(at 168.6899 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1287,31 +1323,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "sig_TFT_DC"
-		(shape input)
-		(at 142.24 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6d7808a5-fc5b-4064-aef0-012cf99851a7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.9739 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -1328,6 +1340,54 @@
 		(uuid "6dd7d8fa-1a49-4b1a-b131-5513762ecb46")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 92.8528 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "sig_TFT_DC"
+		(shape input)
+		(at 130.81 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6dee80a1-cbb4-4f41-960b-6fd561151e7b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.0761 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "sig_HAPTIC"
+		(shape input)
+		(at 105.41 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6ee94815-1206-41de-a551-318bd4f54d54")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.6762 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1387,19 +1447,19 @@
 			)
 		)
 	)
-	(global_label "sig_LED_DATA"
+	(global_label "sig_EXP_RESET"
 		(shape input)
-		(at 140.97 149.86 180)
+		(at 156.21 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "95578de1-d7c7-4bbf-b1ae-a359ce637448")
+		(uuid "923c7c0e-64b5-4aa6-88d3-55385bf4c570")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.4058 149.86 0)
+			(at 173.2859 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1407,7 +1467,31 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
+			)
+		)
+	)
+	(global_label "sigcs_SD"
+		(shape input)
+		(at 130.81 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "942cf595-018b-4d94-b663-54b3f9b5666c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.1409 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -1435,19 +1519,19 @@
 			)
 		)
 	)
-	(global_label "sig_ADXL_INT1"
+	(global_label "sigcs_TFT"
 		(shape input)
-		(at 140.97 143.51 180)
+		(at 130.81 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "a470e78b-4d47-4a92-81b0-c98b2f2317a5")
+		(uuid "b8380103-1d23-411f-ad16-fb1e1847bdc8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.5591 143.51 0)
+			(at 142.6852 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1455,79 +1539,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "sig_HAPTIC"
-		(shape input)
-		(at 142.24 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa9926c3-89ee-4945-a40c-91639ec93606")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.9738 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "sig_EXP_RESET"
-		(shape input)
-		(at 142.24 121.92 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ab7be2cf-10e6-4638-9a29-96517042e22c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.1641 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "sigcs_SD"
-		(shape input)
-		(at 142.24 125.73 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b35e9d55-40e8-487a-99d8-14532e942e6f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.9091 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -1579,19 +1591,19 @@
 			)
 		)
 	)
-	(global_label "sig_TFT_RESET"
+	(global_label "sig_EXP_INTA"
 		(shape input)
-		(at 142.24 133.35 180)
+		(at 156.21 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "f3821aeb-0d62-4d45-a5a0-a1b6edd337a6")
+		(uuid "e5ac4b26-703d-4d1a-ab84-79c8196314f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.7688 133.35 0)
+			(at 171.5323 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1599,24 +1611,48 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
+			)
+		)
+	)
+	(global_label "sig_ADXL_INT1"
+		(shape input)
+		(at 156.21 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5186b1e-b8b1-4378-bce7-c955e0d28f02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.6209 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 29.21 139.7 90)
+		(lib_id "power:Earth")
+		(at 66.04 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ca10a5e-2495-4509-98dc-43ca14d03874")
-		(property "Reference" "TP4"
-			(at 25.908 134.62 90)
+		(uuid "01bcc925-7c9a-4174-bc9f-21d61760224b")
+		(property "Reference" "#PWR05"
+			(at 66.04 163.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1625,8 +1661,8 @@
 				)
 			)
 		)
-		(property "Value" "RST"
-			(at 25.908 137.16 90)
+		(property "Value" "GND"
+			(at 69.596 159.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1635,8 +1671,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 29.21 134.62 0)
+		(property "Footprint" ""
+			(at 66.04 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1647,7 +1683,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 134.62 0)
+			(at 66.04 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 66.04 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3be7cdc-a861-4ce7-bd55-c89c825792c0")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 29.21 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ca10a5e-2495-4509-98dc-43ca14d03874")
+		(property "Reference" "TP4"
+			(at 25.908 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RST"
+			(at 25.908 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 29.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1658,7 +1771,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 29.21 139.7 0)
+			(at 29.21 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1767,7 +1880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "233cfd36-25f0-4746-a28f-159dc882649e")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 52.07 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1828,7 +1941,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -1923,7 +2036,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a8c4d50-00e5-4f32-a6e0-a8d8e19eca73")
-		(property "Reference" "TP5"
+		(property "Reference" "TP6"
 			(at 51.308 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1982,7 +2095,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP5")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -1990,7 +2103,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 26.67 153.67 90)
+		(at 29.21 161.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2000,8 +2113,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ff327c6-fd5a-4584-ad19-bce1460b4950")
-		(property "Reference" "TP13"
-			(at 23.368 148.59 90)
+		(property "Reference" "TP5"
+			(at 25.908 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2011,7 +2124,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 23.368 151.13 90)
+			(at 25.908 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2021,7 +2134,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 26.67 148.59 0)
+			(at 29.21 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2032,7 +2145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 148.59 0)
+			(at 29.21 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2043,7 +2156,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 26.67 153.67 0)
+			(at 29.21 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2059,7 +2172,161 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP13")
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 62.23 156.21 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39f4e221-62d3-4fad-92f6-c7d2ce8c9043")
+		(property "Reference" "TP10"
+			(at 58.928 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.928 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 62.23 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 62.23 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd7a339f-1967-47b5-b10a-5c4154c37984")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 62.23 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42045f40-afa1-41a8-8b3b-260e73762720")
+		(property "Reference" "TP11"
+			(at 58.928 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.928 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 62.23 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 62.23 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "849a5c1c-4add-4720-a649-cb1de0a39757")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -2077,7 +2344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a4c486c-45db-457e-9ecb-a6639a592108")
-		(property "Reference" "TP8"
+		(property "Reference" "TP16"
 			(at 76.708 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2136,7 +2403,315 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP8")
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 62.23 171.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "555d58de-715f-441f-8789-aeb78acf35df")
+		(property "Reference" "TP12"
+			(at 58.928 166.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.928 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 62.23 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 62.23 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "735b32a5-d873-4942-96bc-b747c23afb2a")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56b3c7fd-4325-4f26-bc1b-36419a3b8a6d")
+		(property "Reference" "TP18"
+			(at 102.108 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HAPTIC"
+			(at 102.108 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 105.41 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c970f61-2ef2-4c3c-8fcb-249d47e16ec8")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59cc6aab-774d-4e44-b4c0-78f3b4693cc6")
+		(property "Reference" "TP24"
+			(at 152.908 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EXPRST"
+			(at 152.908 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 156.21 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6732938e-abc2-403a-8578-3abe0c8166fe")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d6c8ee5-b8a6-4e84-a66d-9b6486541a80")
+		(property "Reference" "TP26"
+			(at 152.908 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADXLCS"
+			(at 152.908 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 156.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6e89fa2-5820-4d3f-933d-b404840582eb")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -2295,6 +2870,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:Earth")
+		(at 66.04 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69cb80c4-25b3-46f6-88bb-de1642895e21")
+		(property "Reference" "#PWR04"
+			(at 66.04 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.596 151.892 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 66.04 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca9f45df-4e22-4c6c-9c5e-dad8864d7d67")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 54.61 116.84 90)
 		(unit 1)
@@ -2306,7 +2958,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d4282fa-0606-46a4-9df0-3c5023fa67ef")
-		(property "Reference" "TP6"
+		(property "Reference" "TP7"
 			(at 51.308 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2365,7 +3017,84 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP6")
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6fed73f6-b722-4978-80e2-de16dd0c4ed0")
+		(property "Reference" "TP23"
+			(at 152.908 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EXPCS"
+			(at 152.908 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 156.21 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa4c3442-20d7-4d00-a9e8-b1d71ba40303")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP23")
 					(unit 1)
 				)
 			)
@@ -2383,7 +3112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71deadaf-aaf7-440a-854a-6d6f1a967c78")
-		(property "Reference" "TP9"
+		(property "Reference" "TP13"
 			(at 76.708 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2442,7 +3171,84 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP9")
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ce13f89-1587-499d-b288-311888d773bc")
+		(property "Reference" "TP27"
+			(at 152.908 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADXLINT"
+			(at 152.908 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 156.21 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51cdf585-b2bd-435c-8f37-b4ec89b7b53e")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP27")
 					(unit 1)
 				)
 			)
@@ -2460,7 +3266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "961533ce-582e-4fe2-b218-db05e1dc498a")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR01"
 			(at 30.48 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2520,7 +3326,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "#PWR038")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -2538,7 +3344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e1ae15f-7d51-4357-8ef3-b536930d3e13")
-		(property "Reference" "TP12"
+		(property "Reference" "TP3"
 			(at 25.908 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2597,7 +3403,238 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP12")
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 66.04 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1c98e9f-0b8f-4fcd-a250-0a50a98ef761")
+		(property "Reference" "#PWR06"
+			(at 66.04 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.596 167.132 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 66.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c125fe4-1849-4194-b4cf-b954242dbcd2")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 130.81 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1e7decf-8690-4955-be9e-3d11e2b425d5")
+		(property "Reference" "TP22"
+			(at 127.508 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SDCS"
+			(at 127.508 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 130.81 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 130.81 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4beba45-75ba-4211-9f81-b47465fda54b")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 130.81 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5aeb76d-2945-46d5-a1b2-ca7e1d02066f")
+		(property "Reference" "TP21"
+			(at 127.508 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFTRST"
+			(at 127.508 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6da00033-2a36-49ca-bd6c-248333d75eaf")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP21")
 					(unit 1)
 				)
 			)
@@ -2615,7 +3652,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad447d0b-bc8b-498e-86de-5c555d12e449")
-		(property "Reference" "TP7"
+		(property "Reference" "TP8"
 			(at 51.308 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2674,7 +3711,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP7")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -2682,7 +3719,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 38.1 148.59 0)
+		(at 40.64 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2691,8 +3728,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b61658ba-9ecc-4f1e-bb8a-4671b24a8fab")
-		(property "Reference" "#PWR048"
-			(at 38.1 152.4 0)
+		(property "Reference" "#PWR02"
+			(at 40.64 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +3740,7 @@
 			)
 		)
 		(property "Value" "VDD_Audio"
-			(at 32.004 147.574 0)
+			(at 34.544 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2713,7 +3750,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 148.59 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +3761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 148.59 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +3772,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 38.1 148.59 0)
+			(at 40.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2751,7 +3788,84 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "#PWR048")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 62.23 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8f9e8e7-10d7-4f2e-abbb-91522977dbca")
+		(property "Reference" "TP9"
+			(at 58.928 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.928 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 62.23 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 62.23 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "565403c0-7861-40d9-90cc-5c30f0260719")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -2921,7 +4035,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4d8f722-f0fd-40e8-a969-bc8f051ed62f")
-		(property "Reference" "TP3"
+		(property "Reference" "TP2"
 			(at 25.908 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,83 +4094,6 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 29.21 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c8682a36-cbaa-4981-8c68-0b41c805a7f6")
-		(property "Reference" "TP2"
-			(at 25.908 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.908 114.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 29.21 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 29.21 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8a281c3a-5adf-4288-8f28-ee3e708a96bf")
-		)
-		(instances
-			(project "TongueTyper"
-				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
 					(reference "TP2")
 					(unit 1)
 				)
@@ -3075,7 +4112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d09277fa-7706-4465-8adf-4bf8edd94ce7")
-		(property "Reference" "TP10"
+		(property "Reference" "TP14"
 			(at 76.708 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3134,7 +4171,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP10")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -3142,7 +4179,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 33.02 118.11 0)
+		(at 66.04 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3150,9 +4187,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e3305572-4d42-45dc-8511-a74d93493440")
-		(property "Reference" "#PWR039"
-			(at 33.02 124.46 0)
+		(uuid "d583ad83-f41a-4fd6-ae82-10e45b6a4676")
+		(property "Reference" "#PWR07"
+			(at 66.04 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +4200,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.576 120.142 0)
+			(at 69.596 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3173,7 +4210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 118.11 0)
+			(at 66.04 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3184,7 +4221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 118.11 0)
+			(at 66.04 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +4232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 33.02 118.11 0)
+			(at 66.04 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3206,12 +4243,89 @@
 			)
 		)
 		(pin "1"
-			(uuid "61c46caf-b52e-4197-824c-b44f187c5ee6")
+			(uuid "1741d1f9-295d-4dbb-8999-69c6945ea989")
 		)
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "#PWR039")
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 130.81 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "deb2d5af-f182-48c8-ad4b-38d56c50c593")
+		(property "Reference" "TP20"
+			(at 127.508 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFTDC"
+			(at 127.508 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 130.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 130.81 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "635404ee-e9e2-474a-a199-f94540c0724d")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -3288,6 +4402,83 @@
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
 					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 130.81 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ecbdf074-83f2-444c-ba4e-fff8a289e149")
+		(property "Reference" "TP19"
+			(at 127.508 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFTCS"
+			(at 127.508 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 130.81 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 130.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66c7087e-c7b7-4a08-9e31-52a66fa7d55a")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -3371,6 +4562,83 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
+		(at 105.41 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f00784b6-e2b4-4240-a176-d269b6760bc9")
+		(property "Reference" "TP17"
+			(at 102.108 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 102.108 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 105.41 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58866ee4-9209-4137-b512-9c170c94a7d6")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
 		(at 80.01 124.46 90)
 		(unit 1)
 		(body_style 1)
@@ -3381,7 +4649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f841e2ff-e2a7-4d2c-b5d2-dc19a3d18d36")
-		(property "Reference" "TP11"
+		(property "Reference" "TP15"
 			(at 76.708 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3440,7 +4708,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
-					(reference "TP11")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -3517,6 +4785,83 @@
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
 					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fdb37b49-8203-4613-bbdf-9d4748c21604")
+		(property "Reference" "TP25"
+			(at 152.908 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EXPINT"
+			(at 152.908 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 156.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "948ba8a8-ee3a-4a42-b8c3-f5c5223ffaae")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22"
+					(reference "TP25")
 					(unit 1)
 				)
 			)

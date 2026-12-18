@@ -555,7 +555,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -21.082 17.018 0)
+			(at -24.384 17.526 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -565,7 +565,7 @@
 			)
 		)
 		(property "Value" "XIAO-ESP32-S3-Plus-SMD-Mod"
-			(at -7.874 15.24 0)
+			(at -11.176 15.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -586,7 +586,7 @@
 			)
 		)
 		(property "Datasheet" "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf"
-			(at 0 -52.07 0)
+			(at 7.112 -60.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -806,6 +806,30 @@
 			)
 			(polyline
 				(pts
+					(xy 6.35 15.24) (xy 6.35 13.97)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 -48.26) (xy 6.35 -49.53)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 34.29 13.97) (xy 34.29 11.43)
 				)
 				(stroke
@@ -843,30 +867,6 @@
 			(polyline
 				(pts
 					(xy 34.29 3.81) (xy 34.29 -13.97)
-				)
-				(stroke
-					(width 0.1524)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 35.56 11.43) (xy 34.29 11.43)
-				)
-				(stroke
-					(width 0.1524)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 35.56 7.62) (xy 34.29 7.62)
 				)
 				(stroke
 					(width 0.1524)
@@ -1153,7 +1153,7 @@
 				)
 			)
 			(pin passive line
-				(at 36.83 7.62 180)
+				(at 6.35 -50.8 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1171,7 +1171,7 @@
 				)
 			)
 			(pin passive line
-				(at 36.83 11.43 180)
+				(at 6.35 16.51 270)
 				(length 2.54)
 				(name "VBUS"
 					(effects
@@ -1353,42 +1353,6 @@
 				)
 			)
 			(pin passive line
-				(at 36.83 -27.94 180)
-				(length 2.54)
-				(name "GPIO41_MTDI_PDM_DATA_RX1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 36.83 -30.48 180)
-				(length 2.54)
-				(name "GPIO40_MTDO_CAM_SDA_I2S_WS"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "25"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
 				(at 36.83 -33.02 180)
 				(length 2.54)
 				(name "EN"
@@ -1417,78 +1381,6 @@
 					)
 				)
 				(number "27"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 36.83 -38.1 180)
-				(length 2.54)
-				(name "GPIO42_MTMS_PDM_CLK_TX1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "28"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 36.83 -40.64 180)
-				(length 2.54)
-				(name "GPIO39_MTCK_CAM_SCL_I2S_SCK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 36.83 -43.18 180)
-				(length 2.54)
-				(name "GPIO19_ESP_USB_D-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 36.83 -45.72 180)
-				(length 2.54)
-				(name "GPIO20_ESP_USB_D+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "31"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1543,6 +1435,120 @@
 					)
 				)
 				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -27.94 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO41_MTDI_PDM_DATA_RX1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -30.48 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO40_MTDO_CAM_SDA_I2S_WS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -38.1 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO42_MTMS_PDM_CLK_TX1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -40.64 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO39_MTCK_CAM_SCL_I2S_SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -43.18 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO19_ESP_USB_D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 36.83 -45.72 180)
+				(length 2.54)
+				(hide yes)
+				(name "GPIO20_ESP_USB_D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
 					(effects
 						(font
 							(size 1.27 1.27)
