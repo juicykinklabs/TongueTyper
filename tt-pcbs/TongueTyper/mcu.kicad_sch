@@ -350,184 +350,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_SPST"
 			(pin_names
 				(offset 0)
@@ -1990,16 +1812,6 @@
 		)
 		(uuid "872a34f7-db00-4c7b-a1dd-909a875b22dc")
 	)
-	(text "during debugging,\nis nice to have easy to push rst button.\ncan be jumped here"
-		(exclude_from_sim no)
-		(at 156.21 92.964 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "898ee5e3-3e8e-4830-b762-02a844f08429")
-	)
 	(text "new reserved PWM/ADC pin"
 		(exclude_from_sim no)
 		(at 41.91 30.48 0)
@@ -2023,19 +1835,13 @@
 		(uuid "210250cc-97dc-4069-b363-a0b455f77bbd")
 	)
 	(junction
-		(at 138.43 78.74)
+		(at 179.07 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "294f7708-295d-4fb9-986d-1a497abe304b")
+		(uuid "b1f022b2-ed5b-4ccb-9f59-a6809e942887")
 	)
 	(junction
-		(at 165.1 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a5c47467-cc95-47af-8d5b-48c87f11b39b")
-	)
-	(junction
-		(at 195.58 88.9)
+		(at 209.55 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f242b291-7c6c-4539-bd84-27c1bea7df62")
@@ -2050,7 +1856,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 88.9) (xy 195.58 88.9)
+			(xy 179.07 88.9) (xy 209.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2060,23 +1866,13 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 88.9) (xy 195.58 91.44)
+			(xy 209.55 88.9) (xy 209.55 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "01903647-dd4a-4db1-91f0-21d3017e57a6")
-	)
-	(wire
-		(pts
-			(xy 156.21 78.74) (xy 180.34 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "072d203e-dea5-4892-909b-18f7873aa484")
 	)
 	(wire
 		(pts
@@ -2127,16 +1923,6 @@
 			(type default)
 		)
 		(uuid "2c41fca3-f0cf-4414-9cc3-bb492f224a3c")
-	)
-	(wire
-		(pts
-			(xy 138.43 83.82) (xy 139.7 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "306843a0-4ae5-497b-bc0e-d456c287f82b")
 	)
 	(polyline
 		(pts
@@ -2200,7 +1986,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 74.93) (xy 165.1 78.74)
+			(xy 179.07 74.93) (xy 179.07 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2210,7 +1996,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 74.93) (xy 167.64 74.93)
+			(xy 179.07 74.93) (xy 181.61 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2240,7 +2026,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 78.74) (xy 195.58 88.9)
+			(xy 209.55 78.74) (xy 209.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2250,17 +2036,17 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 78.74) (xy 165.1 81.28)
+			(xy 179.07 78.74) (xy 194.31 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "849baa73-a116-4d1b-be72-14e5accf3e34")
+		(uuid "81c913ef-91be-40e6-addd-57e29bb292c4")
 	)
 	(wire
 		(pts
-			(xy 195.58 78.74) (xy 190.5 78.74)
+			(xy 209.55 78.74) (xy 204.47 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2300,7 +2086,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 88.9) (xy 165.1 86.36)
+			(xy 179.07 88.9) (xy 179.07 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2310,13 +2096,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 78.74) (xy 138.43 83.82)
+			(xy 137.16 78.74) (xy 134.62 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4dcca5e-eff8-4edc-a1fe-98972557ffbc")
+		(uuid "a4dd85c9-9e56-4f41-853c-5b22576ada5a")
 	)
 	(wire
 		(pts
@@ -2327,16 +2113,6 @@
 			(type default)
 		)
 		(uuid "b5039fa7-55c1-41e5-95a8-d4e2a2323852")
-	)
-	(wire
-		(pts
-			(xy 134.62 78.74) (xy 138.43 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5ff629d-759a-4ef2-84d5-555f0fadc0f9")
 	)
 	(wire
 		(pts
@@ -2360,13 +2136,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 78.74) (xy 146.05 78.74)
+			(xy 179.07 78.74) (xy 179.07 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d43354df-5076-4418-bd28-f5a2e7b0a081")
+		(uuid "c6d9ada2-4b82-4aab-a82d-62ec29818592")
 	)
 	(wire
 		(pts
@@ -2541,30 +2317,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "sig_ESP_RESET"
-		(shape input)
-		(at 139.7 83.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "44682897-b585-4ce4-b71c-fb946c0a8862")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.7759 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -2762,7 +2514,7 @@
 	)
 	(global_label "sig_ACTION"
 		(shape input)
-		(at 167.64 74.93 0)
+		(at 181.61 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2772,7 +2524,7 @@
 		)
 		(uuid "a5fa5caa-4676-4e4f-a916-ca6ec84ce9b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.9667 74.93 0)
+			(at 194.9367 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,6 +2704,30 @@
 			)
 		)
 	)
+	(global_label "sig_ESP_RESET"
+		(shape input)
+		(at 137.16 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e9789b36-d92b-4488-8e94-274db0782f85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.2359 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "sig_TFT_DC"
 		(shape input)
 		(at 73.66 45.72 180)
@@ -3079,7 +2855,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 195.58 91.44 0)
+		(at 209.55 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3089,7 +2865,7 @@
 		(dnp no)
 		(uuid "2fa4b6f0-bea7-4ca2-bf7f-15c4b3898998")
 		(property "Reference" "#PWR012"
-			(at 195.58 97.79 0)
+			(at 209.55 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3100,7 +2876,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.152 91.948 0)
+			(at 214.122 91.948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3111,7 +2887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 91.44 0)
+			(at 209.55 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3122,7 +2898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 91.44 0)
+			(at 209.55 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3133,7 +2909,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 195.58 91.44 0)
+			(at 209.55 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3157,7 +2933,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 185.42 78.74 0)
+		(at 199.39 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3167,7 +2943,7 @@
 		(dnp no)
 		(uuid "2fb02e71-6131-4eff-aa11-02f32cc3bd63")
 		(property "Reference" "SW1"
-			(at 185.166 81.28 0)
+			(at 199.136 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3177,7 +2953,7 @@
 			)
 		)
 		(property "Value" "Angled_Action"
-			(at 185.42 83.566 0)
+			(at 199.39 83.566 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3187,7 +2963,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS"
-			(at 185.42 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3198,7 +2974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3209,7 +2985,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 185.42 78.74 0)
+			(at 199.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3975,88 +3751,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 151.13 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c63ac5cc-64e2-4c61-995f-016f4d5f9baf")
-		(property "Reference" "JP1"
-			(at 151.13 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 151.13 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 151.13 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 151.13 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecdb8b19-a9ef-484a-9b5c-8a0e3d015c28")
-		)
-		(pin "2"
-			(uuid "36cf2ec4-b792-4b2b-b9d6-449cb65a1928")
-		)
-		(instances
-			(project "TongueTyper"
-				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/c2af89da-e758-4d44-9615-ea0115728b5b"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
-		(at 165.1 83.82 0)
+		(at 179.07 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4067,7 +3763,7 @@
 		(fields_autoplaced yes)
 		(uuid "d5326008-45a4-45e1-97ed-b82440835c98")
 		(property "Reference" "C2"
-			(at 167.64 82.5562 0)
+			(at 181.61 82.5562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4078,7 +3774,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 167.64 85.0962 0)
+			(at 181.61 85.0962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4089,7 +3785,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 165.1 83.82 0)
+			(at 179.07 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +3796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 83.82 0)
+			(at 179.07 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +3807,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 165.1 83.82 0)
+			(at 179.07 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

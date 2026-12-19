@@ -1565,7 +1565,7 @@
 	)
 	(text "near mcu"
 		(exclude_from_sim no)
-		(at 133.858 84.582 0)
+		(at 135.128 76.454 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1574,28 +1574,22 @@
 		(uuid "dfecc855-5217-42b4-a8a8-7f2fc8f6f3b3")
 	)
 	(junction
-		(at 137.16 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14a5df9c-6ffd-4954-8e14-bbb257f9e129")
-	)
-	(junction
 		(at 88.9 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3698b0df-f2fc-49a1-8360-4f7fb024e042")
 	)
 	(junction
-		(at 137.16 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a5068dfc-74bb-41db-b295-2202615a8775")
-	)
-	(junction
 		(at 189.23 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba67fed8-d4ae-4294-8a65-1b26330329a3")
+	)
+	(junction
+		(at 133.35 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6feb319-fb87-40ff-a1d7-8fc7a2faed9a")
 	)
 	(junction
 		(at 91.44 82.55)
@@ -1631,6 +1625,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 90.17) (xy 133.35 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10603291-743c-48f1-b344-6732cb095520")
+	)
+	(wire
+		(pts
 			(xy 43.18 85.09) (xy 43.18 86.36)
 		)
 		(stroke
@@ -1638,16 +1642,6 @@
 			(type default)
 		)
 		(uuid "12b4b9c5-9325-47d0-9a9a-6c9610267e20")
-	)
-	(wire
-		(pts
-			(xy 137.16 78.74) (xy 137.16 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14bbe576-fede-4940-9139-475df05dcd10")
 	)
 	(wire
 		(pts
@@ -1701,7 +1695,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 63.5) (xy 137.16 63.5)
+			(xy 88.9 63.5) (xy 139.7 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1741,13 +1735,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 63.5) (xy 137.16 73.66)
+			(xy 133.35 82.55) (xy 139.7 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ff89ec0-d754-4b7a-ad26-4823bac29c6d")
+		(uuid "72465f38-e974-40d7-bd8d-011d5e73fe3e")
 	)
 	(wire
 		(pts
@@ -1771,7 +1765,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 82.55) (xy 137.16 82.55)
+			(xy 130.81 82.55) (xy 133.35 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1801,13 +1795,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 82.55) (xy 130.81 82.55)
+			(xy 133.35 85.09) (xy 133.35 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "96957b46-3f77-45ae-aa75-6c7942b64e15")
+		(uuid "a4205a8a-5795-4204-aa1f-f66d3913fd7a")
 	)
 	(wire
 		(pts
@@ -1818,16 +1812,6 @@
 			(type default)
 		)
 		(uuid "b9188fa4-d8ef-4b13-be8e-0a73cb256f73")
-	)
-	(wire
-		(pts
-			(xy 137.16 63.5) (xy 139.7 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f070f9fc-3147-4597-8b76-f40b97861088")
 	)
 	(wire
 		(pts
@@ -2573,7 +2557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c504d84-4f67-4fed-958e-d081eeb37f02")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR016"
 			(at 189.23 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2633,89 +2617,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 137.16 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "48499876-9830-42f9-a01b-db10b0d95f67")
-		(property "Reference" "C3"
-			(at 139.7 74.9362 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 139.7 77.4762 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 137.16 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 137.16 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0a60684-afd1-41da-a916-21b1fac7e960")
-		)
-		(pin "2"
-			(uuid "7b6b9100-b6d8-452a-a074-04bc17b09cbf")
-		)
-		(instances
-			(project "TongueTyper"
-				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
-					(reference "C3")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -3256,7 +3158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aef29323-f065-4765-946d-c7721813e13d")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR017"
 			(at 201.93 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3317,7 +3219,167 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
-					(reference "#PWR016")
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 133.35 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6b58681-4397-4d09-85c0-cbd255b5abd7")
+		(property "Reference" "#PWR015"
+			(at 133.35 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.922 94.488 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 133.35 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c112ab87-b01e-41bd-8392-996b108ffc66")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 133.35 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2b26a64-8192-4fe8-9f29-165a73372f25")
+		(property "Reference" "C3"
+			(at 135.89 86.3662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 135.89 88.9062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f9a55c3-69c2-4030-a848-75e69472d392")
+		)
+		(pin "2"
+			(uuid "e85b5d4a-be5d-4888-a0d2-01862e15bac7")
+		)
+		(instances
+			(project "TongueTyper"
+				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -3335,7 +3397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2f0d6e4-caa1-46b2-9132-f00ef21a53d6")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 125.73 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3397,7 +3459,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/3e7c9a26-541a-496c-bab5-81a48d2b6387"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
