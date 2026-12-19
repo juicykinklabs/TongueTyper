@@ -37,7 +37,7 @@ void task_mouse(void *pv) {
         // gravity
         static const double g                  = 9.81;
         static const double TILT_DP_THRESH     = 0.97; // if we fall below this, start using accel data to move the mouse
-        static const uint32_t REPORT_FREQUENCY = 100;  // HZ
+        static const uint32_t REPORT_FREQUENCY = 100;  // HZ, todo: make configurable
         // static const uint32_t DPI              = 800;  // for inches per second calcuations
         // static const double INCH_PER_SEC_MAX   = 4.0;  // under 1g
         int DOTS_PER_TICK_MAX = (settings.hid.mouseSense) / REPORT_FREQUENCY;

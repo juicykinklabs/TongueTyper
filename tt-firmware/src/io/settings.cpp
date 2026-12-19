@@ -204,7 +204,7 @@ bool getSettingsConfig(SettingsConfig &sc, const SettingsConfig& dsc, bool allow
 
     if (!success || !read_went_ok) {
         if (allow_modification) {
-            debugln("a setting was invalid, writing back its default value");
+            debugln("one or more settings were invalid, writing back their default values");
             return writeSettingsConfig(sc);
         } else {
             return false;

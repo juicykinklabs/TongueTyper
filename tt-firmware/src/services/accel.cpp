@@ -17,7 +17,7 @@ void task_accel(void *pv) {
     if (xSemaphoreTake(Mutexes::SPI, portMAX_DELAY) == pdTRUE) {
         uint32_t failcount = 0;
         bool success = accel.init(SPISpeed::ACCEL);
-        while (!success && (failcount < 3000)) {
+        while (!success && (failcount < 3)) {
             debugln("adxl init fail");
             Serial.flush();
             vTaskDelay(500 / portTICK_PERIOD_MS);

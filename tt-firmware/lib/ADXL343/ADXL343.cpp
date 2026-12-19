@@ -2,7 +2,7 @@
 
 // #include <limits.h>
 
-#define MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE (100)
+#define MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE (10)
 
 ADXL343::ADXL343(uint8_t cs, uint8_t sck, uint8_t miso, uint8_t mosi) {
     _cs       = cs;
@@ -36,8 +36,8 @@ bool ADXL343::init(uint32_t spi_bus_clock) {
 void ADXL343::writeRegister(uint8_t reg, uint8_t value) {
     uint8_t buffer[2] = {reg, value};
     SPI.beginTransaction(SPISettings(_spiclock, MSBFIRST, SPI_MODE3));
-    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     digitalWrite(_cs, LOW);
+    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     SPI.transfer(buffer, 2);
     digitalWrite(_cs, HIGH);
     SPI.endTransaction();
@@ -46,8 +46,8 @@ void ADXL343::writeRegister(uint8_t reg, uint8_t value) {
 uint8_t ADXL343::readRegister(uint8_t reg) {
     uint8_t buffer[2] = {uint8_t(reg | 0x80), uint8_t(0xFF)};
     SPI.beginTransaction(SPISettings(_spiclock, MSBFIRST, SPI_MODE3));
-    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     digitalWrite(_cs, LOW);
+    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     SPI.transfer(buffer, 2); // 1 byte address, 1 byte return
     digitalWrite(_cs, HIGH);
     SPI.endTransaction();
@@ -84,9 +84,8 @@ void ADXL343::getAccelerationRaw(int16_t *x, int16_t *y, int16_t *z) {
     SPI.end();
     SPI.begin(_sck, _miso, _mosi);
     SPI.beginTransaction(SPISettings(_spiclock, MSBFIRST, SPI_MODE3));
-    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     digitalWrite(_cs, LOW);
-    delayMicroseconds(2);
+    delayMicroseconds(MICROS_CS_HIGH_BEFORE_POLARITY_PHASE_CHANGE);
     SPI.transfer(buffer, 7); // address + 6 data bytes
     digitalWrite(_cs, HIGH);
     SPI.endTransaction();
