@@ -43,6 +43,8 @@ float g_battery_voltage = VBAT_FULL;
 
 void initTaskGlobals() {
     // our entry point in setup()
+    // sets up Serial and USB connection
+
     DEVICE_MODE = INITIALIZING;
 
     g_accelEvent.x = 0;
@@ -78,4 +80,5 @@ void initTaskGlobals() {
     q_haptic      = xQueueCreate(2, sizeof(HapticMessage));
 
     debuglnF("Init complete");
+    Serial.setTxTimeoutMs(0);
 }

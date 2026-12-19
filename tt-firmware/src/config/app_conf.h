@@ -18,7 +18,6 @@
 inline void debugPoorMansBreakPoint() {Serial.println("..."); while(!Serial.available()) {yield();} while(Serial.available()) {Serial.read();}}
 
 #ifdef VERSION_DEV
-#define debugStart() Serial.begin(BAUDRATE_ESP32);
 
 #define debug(...) {dbg_timestamp(); Serial.print(__VA_ARGS__);}
 #define debugln(...) {dbg_timestamp(); Serial.println(__VA_ARGS__);}
