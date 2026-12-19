@@ -2,8 +2,6 @@
 
 A reinvented talking-gag platform with WiFi control, USB output, accelerometer, speaker, and haptic feedback.
 
-![](images/Assembly-backleft.png)
-
 ## ⚠️ Pre-release
 This repo is still missing a lot of documentation, and there are no releases at this time.
 Feel free to take a look around though.
