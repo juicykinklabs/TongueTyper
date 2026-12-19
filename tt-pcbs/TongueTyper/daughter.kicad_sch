@@ -2058,7 +2058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08239a3b-33a2-40c3-9f69-3f7a8d9db11f")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 34.29 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2119,7 +2119,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -2136,7 +2136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32f9b7ef-793f-4600-b3e4-af725552cfa2")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR020"
 			(at 86.36 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2196,7 +2196,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR019")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -2213,7 +2213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c166d28-c5ab-4633-b5c7-15e3977036bd")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 106.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2274,7 +2274,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -2291,7 +2291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6adc9f76-a480-4406-84a9-c722d585ac6c")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 109.22 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2351,7 +2351,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR022")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -2379,7 +2379,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x10_Odd_Even"
+		(property "Value" "M50-3601042R"
 			(at 43.18 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.harwin.com/products/M50-3601042R"
 			(at 41.91 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2513,7 +2513,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x10_Odd_Even"
+		(property "Value" "M50-3601042R"
 			(at 97.79 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2534,7 +2534,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.harwin.com/products/M50-3601042R"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2636,7 +2636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88a7c8a-ff06-4553-b760-9b77b5b88c4e")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR019"
 			(at 52.07 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2697,7 +2697,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR018")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -2714,7 +2714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f74342b1-7d6d-44c2-b42f-5c378ccb2c2e")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 88.9 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2775,7 +2775,7 @@
 		(instances
 			(project "TongueTyper"
 				(path "/b97544af-8f67-449b-aed7-6b55c17bcd22/dfcaa2db-25d5-45da-b287-48ccb40f9224"
-					(reference "#PWR020")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
